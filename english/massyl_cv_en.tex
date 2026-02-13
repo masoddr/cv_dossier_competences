@@ -1,0 +1,153 @@
+\documentclass[10pt,a4paper,ragged2e]{altacv}
+
+%% AltaCV uses the fontawesome and academicon fonts
+%% and packages.
+%% See texdoc.net/pkg/fontawecome and http://texdoc.net/pkg/academicons for full list of symbols. You MUST compile with XeLaTeX or LuaLaTeX if you want to use academicons.
+
+% Change the page layout if you need to
+\geometry{left=1cm,right=9cm,marginparwidth=6.8cm,marginparsep=1.2cm,top=1.25cm,bottom=1.25cm}
+
+% Change the font if you want to, depending on whether
+% you're using pdflatex or xelatex/lualatex
+\ifxetexorluatex
+  % If using xelatex or lualatex:
+  \setmainfont{Carlito}
+\else
+  % If using pdflatex:
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \usepackage[default]{lato}
+  \usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    urlcolor=blue % or black, or your choice
+}
+\fi
+
+% Change the colours if you want to
+\definecolor{VividPurple}{HTML}{3E0097}
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{37474F}
+\colorlet{heading}{VividPurple}
+\colorlet{accent}{VividPurple}
+\colorlet{emphasis}{SlateGrey}
+\colorlet{body}{LightGrey}
+
+% Change the bullets for itemize and rating marker
+% for \cvskill if you want to
+\renewcommand{\itemmarker}{{\small\textbullet}}
+\renewcommand{\ratingmarker}{\faCircle}
+
+\begin{document}
+\name{Massyl OUADDOUR}
+
+\tagline{Python Backend Engineer | APIs \& robust systems
+\\ FastAPI, Flask | 5 years of experience}
+% Photo of Massyl
+\photo{3cm}{Massyl.jpg}
+\personalinfo{%
+    \email{ouaddour.massyl@gmail.com}
+    \phone{+33 6 16 63 51 87}
+    \location{Paris, France}
+    \linkedin{linkedin.com/in/massylouaddour/}
+    {Driving licence (B)}
+    \href{https://massylouaddour.vercel.app/}{Portfolio}
+
+\vspace{1em}
+\small
+Backend Python engineer with 5 years of experience designing and deploying robust software systems. 
+Specialised in building Python APIs (FastAPI, Flask), complex business logic and performance optimisation. 
+Strong culture of tested and industrialised code (Pytest, CI/CD) gained in critical environments (CNES, Airbus DS, Orus).
+\normalsize
+}
+
+%% Make the header extend all the way to the right, if you want.
+\begin{fullwidth}
+\makecvheader
+\end{fullwidth}
+
+%% Depending on your tastes, you may want to make fonts of itemize environments slightly smaller
+\AtBeginEnvironment{itemize}{\small}
+
+%% Provide the file name containing the sidebar contents as an optional parameter to \cvsection.
+%% You can always just use \marginpar{...} if you do
+%% not need to align the top of the contents to any
+%% \cvsection title in the "main" bar.
+
+\cvsection[cv_sidebar_en]{Professional experience}
+
+\cvevent{Full-time | Python Backend Engineer | Space Engineer}{ORUS}{Sept. 2025 -- Present}{Paris/Toulouse, Hybrid}
+\begin{itemize}
+    \item Development of Python backend modules exposing complex computation engines
+    \item Structuring business logic, unit tests and performance optimisation
+    \item End-to-end industrialisation (Git, CI/CD, Linux)
+\end{itemize}
+\vspace{5px}
+
+\cvevent{Full-time | Python Backend Engineer | Space Engineer}{Neverhack}{Jun. 2021 -- Aug. 2025}{Toulouse, France}
+\begin{itemize}
+
+\item \textbf{CNES (4 months)} — Development of a Python backend for a satellite constellation simulator
+\\- Implementation of computation engines and data pipelines (link budgets, parallel processing)
+\\- Exposure of results through internal interfaces and automated tools
+\\- Stack: \textbf{Python (NumPy, Pandas)}, \textbf{Linux}, \textbf{Git}, \textbf{CI/CD}
+
+\item \textbf{Airbus Defence \& Space (13 months)} — Python backend for a satellite quantum key exchange simulator
+\\- Design of business modules, error handling, unit tests and continuous integration
+\\- Development of tools to access results (GUI, visualisation, export)
+\\- Stack: \textbf{Python}, \textbf{Docker}, \textbf{Pytest}, \textbf{SonarQube}, \textbf{CI/CD}
+
+\item \textbf{CNES (11 months)} — Python backend for Satcom platform (CESARS)
+\\- Development of Python scripts and services for performance measurement and system validation
+\\- Test automation and quality tooling
+\\- Stack: \textbf{Python}, \textbf{Bash}, \textbf{Linux}
+
+\item \textbf{DGA (12 months)} — Software development for EMC test systems
+\\- Implementation of application services and GUIs for instrument control
+\\- Database integration and numerical processing
+\\- Stack: \textbf{Java}, \textbf{C++}, \textbf{PostgreSQL}
+
+\end{itemize}
+
+
+\cvsection{Technical skills}
+
+\textbf{Backend \& APIs} :
+\cvtag{FastAPI} \cvtag{Flask}
+\cvtag{REST APIs}
+\cvtag{Backend architecture}
+
+\textbf{Python} :
+\cvtag{NumPy} \cvtag{Pandas} \cvtag{Scipy}
+\cvtag{Data processing}
+
+\textbf{Testing \& Quality} :
+\cvtag{Pytest}
+\cvtag{Unit tests}
+\cvtag{Integration tests}
+\cvtag{Best practices}
+
+\textbf{DevOps} :
+\cvtag{Docker}
+\cvtag{CI/CD}
+\cvtag{Git}
+\cvtag{Linux}
+
+\textbf{Databases} :
+\cvtag{PostgreSQL}
+\cvtag{SQLite}
+
+\textbf{Automation \& Workflows} :
+\cvtag{n8n}
+\cvtag{Orchestration}
+\cvtag{API integrations}
+
+\textbf{Other} :
+\cvtag{Java}
+\cvtag{C++}
+\cvtag{Bash}
+
+\clearpage
+
+\end{document}
+

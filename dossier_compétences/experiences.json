@@ -1,0 +1,391 @@
+{
+  "informations_personnelles": {
+    "nom": "Massyl OUADDOUR",
+    "poste": "Développeur Backend Python | Ingénieur R&D",
+    "email": "ouaddour.massyl@gmail.com",
+    "telephone": "+33 6 16 63 51 87",
+    "localisation": "Paris, France",
+    "linkedin": "linkedin.com/in/massylouaddour/",
+    "disponibilite": "Disponible immédiatement"
+  },
+  "competences": {
+    "langages_developpement": [
+      {
+        "nom": "Python",
+        "pourcentage": 100,
+        "niveau": "Expert",
+        "icon": "faPython"
+      },
+      {
+        "nom": "Bash",
+        "pourcentage": 85,
+        "niveau": "Avancé",
+        "icon": "faTerminal"
+      },
+      {
+        "nom": "Latex",
+        "pourcentage": 85,
+        "niveau": "Avancé",
+        "icon": "faLatex"
+      },
+      {
+        "nom": "Java",
+        "pourcentage": 75,
+        "niveau": "Avancé",
+        "icon": "faJava"
+      },
+      {
+        "nom": "C++",
+        "pourcentage": 70,
+        "niveau": "Intermédiaire",
+        "icon": "faCode"
+      },
+      {
+        "nom": "VBA",
+        "pourcentage": 65,
+        "niveau": "Intermédiaire",
+        "icon": "faCode"
+      },
+      {
+        "nom": "React",
+        "pourcentage": 60,
+        "niveau": "Intermédiaire",
+        "icon": "faJs"
+      }
+    ],
+    "environnements": [
+      "Linux",
+      "Windows",
+      "Serveur CI/CD (Jenkins, SonarQube)",
+      "Serveur de production (Docker, Kubernetes)"
+    ],
+    "bases_de_donnees": [
+      "PostgreSQL",
+      "SQLite",
+      "SQLAlchemy"
+    ],
+    "outils": [
+      "NumPy",
+      "SciPy",
+      "Pandas",
+      "Pytest",
+      "FastAPI",
+      "Flask",
+      "PyQt",
+      "Tkinter",
+      "Xarray",
+      "Dask",
+      "SonarQube",
+      "Ansible",
+      "LLM (OpenAI, Groq)",
+      "RAG",
+      "Machine Learning"
+    ],
+    "competences_fonctionnelles": [
+      "Développement backend Python et API REST (NumPy, SciPy, Pandas, FastAPI, Flask)",
+      "Développement frontend React et Python (PyQt, Tkinter)",
+      "Traitement de données (NumPy, Pandas, SciPy)",
+      "Simulation numérique et calcul scientifique (traitement de données volumineuses, parallélisation, Dask)",
+      "Ingénierie des Systèmes Spatiaux (simulation d'orbites, modélisation physique et géométrique)",
+      "Télécommunications spatiales (SatCom, communications quantiques)"
+    ],
+    "langues": [
+      {
+        "langue": "Français",
+        "niveau": "Langue maternelle"
+      },
+      {
+        "langue": "Anglais",
+        "niveau": "Courant"
+      }
+    ]
+  },
+  "formation": [
+    {
+      "periode": {
+        "debut": "2019",
+        "fin": "2020"
+      },
+      "etablissement": "Sorbonne Université",
+      "diplome": "Master 2 - \"Outils et Systèmes de l'Astronomie et de l'Espace\"",
+      "specialisation": "Télécommunications, Systèmes Embarqués et Méthodes Numériques",
+      "projets_cles": [
+        "Implémentation de modèles par éléments finis",
+        "Développement de systèmes embarqués",
+        "Simulations de contrôle thermique"
+      ]
+    },
+    {
+      "periode": {
+        "debut": "",
+        "fin": ""
+      },
+      "etablissement": "Sorbonne Université",
+      "diplome": "Maîtrise de Physique Fondamentale"
+    },
+    {
+      "periode": {
+        "debut": "",
+        "fin": ""
+      },
+      "etablissement": "Sorbonne Université",
+      "diplome": "Licence de Mathématiques"
+    },
+    {
+      "periode": {
+        "debut": "2012",
+        "fin": "2015"
+      },
+      "etablissement": "Lycée Buffon",
+      "diplome": "Classes Préparatoires MPSI-MP"
+    }
+  ],
+  "projets": [
+    {
+      "nom": "Revise Tes Maths",
+      "url": "www.revise-tes-maths.fr",
+      "description": "Développement frontend d'un site web statique avec Astro (framework moderne), TypeScript, intégration React, et styling avec Tailwind CSSu pour mes cours de maths en ligne avec visionnage d'annales, cours et exercices.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Astro",
+        "VPS",
+        "Reverse Proxy",
+        "Administration Serveur"
+      ]
+    },
+    {
+      "nom": "Cinephoria",
+      "url": "www.cinephoria.fr",
+      "description": "Développement frontend d'un site web statique avec Astro (framework moderne), TypeScript, intégration React, et styling avec Tailwind CSS pour répertorier les séances des cinémas de Toulouse pour faciliter la recherche de films.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Astro",
+        "VPS",
+        "Reverse Proxy",
+        "Administration Serveur",
+        "Backend Python"
+      ]
+    },
+    {
+      "nom": "Optimise Ton CV",
+      "url": "www.optimise-ton-cv.fr",
+      "description": "Développement frontend d'un site web statique avec Astro (framework moderne), TypeScript, intégration React, et styling avec Tailwind CSS pour permettre d'améliorer un CV uploadé pour les ATS (Applicant Tracking Systems).",
+      "technologies": [
+        "Astro",
+        "React",
+        "Backend Python",
+        "LLM API",
+        "Groq",
+        "VPS",
+        "Reverse Proxy",
+        "Administration Serveur"
+      ]
+    },
+    {
+      "nom": "Portfolio Personnel",
+      "url": "massylouaddour.vercel.app",
+      "description": "Portfolio personnel présentant mes compétences, expériences et projets en tant qu'Ingénieur Systèmes Spatiaux et Développeur Python.",
+      "technologies": [
+        "Astro",
+        "React",
+        "Vercel",
+        "TypeScript"
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "titre": "Développeur Backend Python | Ingénieur Spatial R&D",
+      "entreprise": "ORUS",
+      "type_contrat": "CDI",
+      "periode": {
+        "debut": "sept. 2025",
+        "fin": "aujourd'hui",
+        "duree": "6 mois"
+      },
+      "lieu": "Paris et périphérie",
+      "mode_travail": "Hybride",
+      "description": "Développeur backend Python et ingénieur en systèmes spatiaux, j'interviens sur le développement de simulateurs d'observation de la Terre, avec un fort accent sur la modélisation physique et géométrique des chaînes image.",
+      "missions": [
+        "Développement et maintenance d'outils de production en Python pour simulateurs critiques d'observation de la Terre (modélisation physique et géométrique)",
+        "Conception de modules backend testés (Pytest), robustes et performants, intégrés dans des pipelines existants",
+        "Participation active aux revues de code, à la documentation technique et à l'amélioration continue des pratiques de développement",
+        "Développement de modules de simulation end-to-end en Python (Numpy, Pandas)",
+        "Conception et le déploiement de services backend (FastAPI, Flask)",
+        "Modélisation des orbites satellites, attitudes et géométries d'observation",
+        "Calcul des lignes de visée, projections sol et paramètres instrumentaux",
+        "Manipulation de données scientifiques volumineuses (NumPy, Xarray, Dask)",
+        "Structuration du code, optimisation des performances et fiabilité des calculs",
+        "Travail en environnement Linux et workflows collaboratifs Git"
+      ],
+      "stack": [
+        "Python (NumPy, SciPy, Pandas, FastAPI, Flask, Xarray, Dask)",
+        "Pytest",
+        "Linux",
+        "Git"
+      ],
+      "competences": [
+        "Python",
+        "Simulation numérique",
+        "Traitement de données",
+        "Modélisation physique et géométrique",
+        "Chaînes image",
+        "Observation de la Terre",
+        "Systèmes spatiaux",
+        "Ingénierie des Systèmes Spatiaux",
+        "Simulation numérique"
+      ],
+      "competences_count": 36
+    },
+    {
+      "titre": "Développeur Backend Python | Ingénieur Spatial R&D",
+      "entreprise": "NEVERHACK",
+      "type_contrat": "CDI",
+      "periode": {
+        "debut": "juin 2021",
+        "fin": "août 2025",
+        "duree": "4 ans 2 mois"
+      },
+      "lieu": "Toulouse, France",
+      "sous_missions": [
+        {
+          "client": "CNES",
+          "duree": "4 mois",
+          "projet": "Simulateur Python pour constellations satellitaires télécommunications",
+          "description": "Développement d'un simulateur complet de constellations satellitaires, avec génération de clés et visualisation temps réel.",
+          "missions": [
+            "Développement d'outils backend (calculs, traitements parallèles, optimisation performances) intégrés aux chaînes internes",
+            "Conception de pipelines de calcul en Python (NumPy)",
+            "Traitement de données volumineuses (NumPy, Pandas, SciPy)",
+            "Visualisation 3D avec PyVista",
+            "Structuration de données complexes avec Xarray (dimensions, métadonnées, traçabilité)",
+            "Parallélisation et montée en charge des traitements via Dask",
+            "Conteneurisation des services backend (Docker)",
+            "CI/CD (Jenkins, SonarQube)",
+            "Tests unitaires (Pytest)",
+            "Documentation technique"
+          ],
+          "stack": [
+            "Python (NumPy, SciPy, Pandas, FastAPI, Flask, Xarray, Dask)",
+            "Pytest",
+            "Docker",
+            "FastAPI",
+            "Flask",
+            "Linux",
+            "Git",
+            "SonarQube",
+            "CI/CD"
+          ],
+          "contexte": "Travail à l'interface entre ingénierie logicielle Python et modélisation système spatiale."
+        },
+        {
+          "client": "Airbus Defence & Space",
+          "duree": "13 mois",
+          "projet": "Simulateur de système satellitaire de cryptographie quantique QKDSIM",
+          "description": "Développement d'un simulateur complet de liaison quantique satellite-sol, avec génération de clés et visualisation temps réel.",
+          "missions": [
+            "Architecture orientée maintenabilité : code structuré, robuste, adapté à l'évolution des besoins métiers",
+            "Développement backendPython avec tests unitaires, logique métier et IHM, visualisation 3D, modèles physiques",
+            "Conception d'une IHM PyQt/Tkinter pour configuration des paramètres du simulateur",
+            "Conception d'un outil de visualisation 3D avec PyVista",
+            "Déploiement des services backend (FastAPI, Flask) dans des conteneurs Docker",
+            "Mise en place de tests unitaires (Pytest)",
+            "CI/CD (Jenkins, SonarQube)",
+            "Documentation technique"
+          ],
+          "stack": [
+            "Python (NumPy, SciPy, Pandas, FastAPI, Flask, Xarray, Dask)",
+            "FastAPI",
+            "Flask",
+            "Pytest",
+            "Docker",
+            "Linux",
+            "Git",
+            "SonarQube",
+            "CI/CD",
+            "PyQt",
+            "Tkinter"
+          ],
+          "resultat": "Le simulateur est aujourd'hui utilisé comme outil interactif pour démonstrations techniques et scénarios réutilisables."
+        },
+        {
+          "client": "CNES",
+          "duree": "9 mois",
+          "projet": "Backend Python pour plateforme Satcom (CESARS)",
+          "description": "Développement de scripts et services Python backend pour la mesure de performances et la validation système sur la plateforme CESARS (Satcom). Automatisation de tests et outillage qualité pour la validation et l'exploitation de solutions télécoms satellitaires.",
+          "missions": [
+            "Développement de scripts Python pour la collecte, l'analyse et la validation de mesures de performance Satcom",
+            "Mise en place de services backend (FastAPI, Flask) pour l'automatisation des tests et la supervision de la plateforme",
+            "Traitement de données volumineuses (NumPy, Pandas, SciPy)",
+            "Développement d'une interface utilisateur (IHM) avec PyQt/Tkinter pour la configuration des paramètres des tests",
+            "Automatisation des scénarios de tests qualité sur différents environnements et matériels",
+            "Scripting Bash/Python pour l'exploitation de résultats (KPI, QoS, rapports automatisés)",
+            "Rédaction de procédures techniques et documentation d'outils pour les équipes support",
+            "Contribution à l'amélioration de l'outillage qualité au sein de la plateforme CESARS"
+          ],
+          "stack": [
+            "Python",
+            "Bash",
+            "Linux",
+            "Git",
+            "SonarQube",
+            "CI/CD",
+            "PyQt",
+            "Tkinter",
+            "FastAPI",
+            "Flask"
+          ]
+        },
+        {
+          "client": "DGA (Direction générale de l'armement)",
+          "duree": "12 mois",
+          "projet": "Développement logiciel et IHM pour essais CEM",
+          "description": "Développement logiciel backend et IHM dédiés aux systèmes d’essais de compatibilité électromagnétique (CEM), avec focalisation sur la robustesse applicative et la fiabilité du traitement des données techniques.",
+          "missions": [
+            "Conception et implémentation de services backend pour le pilotage automatisé d’instruments de mesure, facilitant l’acquisition structurée et la traçabilité des données de test",
+            "Développement d’interfaces utilisateur (IHM) pour une interaction efficace et intuitive avec les bancs d’essais CEM",
+            "Intégration d’une base de données PostgreSQL pour la gestion centralisée des résultats, incluant des traitements numériques et des calculs scientifiques (Java, C++)",
+            "Mise au point de modules de calcul et d’exploitation des données, garantissant performance, contrôlabilité et maintenabilité logicielle sur l’ensemble de la chaîne de mesure",
+            "Rédaction de documentation technique et guides utilisateurs afin d’assurer l’autonomie des équipes de test et la pérennité des solutions déployées",
+            "Amélioration continue de l’architecture logicielle backend : code structuré, robuste, adapté à l’évolution des besoins métiers"
+          ],
+          "stack": [
+            "Java",
+            "C++",
+            "Git",
+            "PostgreSQL",
+            "Linux"
+          ]
+        },
+        {
+          "client": "CNES",
+          "duree": "2 mois",
+          "projet": "Simulateur d'orbite – Migration Scilab vers VBA, IHM C++/Qt",
+          "description": "Conception d'un simulateur d'orbite pour soutenir la planification des missions.",
+          "missions": [
+            "Maintenance et évolution d'outils existants, prise en main rapide d'environnements hétérogènes",
+            "Simulation d'orbites et prédiction de trajectoires satellites (Runge-Kutta)",
+            "Génération de mesures physiques synthétiques (C/N₀, bilan de liaison, signaux GPS)",
+            "Refonte d'IHM (C++/Qt) et intégration d'API pour rejeux de signaux GNSS",
+            "Refactoring Python : docstrings, typing, amélioration de la lisibilité et de la collaboration",
+            "Visualisation de courbes avec matplotlib, extraction de données (CSV)",
+            "Documentation technique d'un moteur de calcul scientifique (optique, physique)",
+            "Implémenté en Python et VBA"
+          ],
+          "stack": [
+            "Python",
+            "Bash",
+            "C++/Qt",
+            "Linux",
+            "VBA",
+            "Scilab"
+          ]
+        }
+      ]
+    }
+  ]
+}
